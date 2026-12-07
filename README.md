@@ -28,7 +28,7 @@
 
 ## What it is
 
-HoldemForge is the complete **Texas Hold'em source code** for a ready-to-deploy **poker club platform**. Players create clubs, invite friends and open tables; operators manage players, clubs and content from an admin panel. You get the full source code and deploy it on your own server with one script.
+HoldemForge is the complete **Texas Hold'em source code** for a ready-to-deploy **poker club platform**. Players create clubs, invite friends and open tables; operators manage players, clubs and content from the owner panel. You get the full source code and deploy it on your own server with one script.
 
 This repository is the English overview; the full source code is delivered on purchase. Try the free [poker odds calculator](https://holdemforge.com/poker-odds-calculator/) built on our open-source engine.
 
@@ -94,7 +94,7 @@ flowchart LR
 ## Deployment
 
 - **One script.** `install.sh` generates every secret on first run, can obtain HTTPS certificates automatically and checks the installation at the end. Re-running it only rebuilds what changed.
-- **No third-party keys in the code.** SMS and email providers are configured in the admin panel after deployment.
+- **No third-party keys in the code.** SMS and email providers are configured in the owner panel after deployment.
 - **Change domains without rebuilding the client.** Server addresses are set at deploy time.
 - **Rebrand in one place.** One setting for the platform name; images are replaced by name from a checklist.
 - **Requirements:** a Linux server and a domain name. Step-by-step instructions are in the included deployment guide.
