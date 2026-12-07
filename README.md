@@ -128,3 +128,5 @@ HoldemForge is an independent studio that builds poker software — this platfor
 - Website: [holdemforge.com](https://holdemforge.com)
 
 We'll reply within 24 hours.
+
+**Official contact only:** hello@holdemforge.com and Telegram @holdemforge. We never message you first — anyone else is not us.
