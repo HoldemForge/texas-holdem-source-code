@@ -17,7 +17,8 @@
   <a href="https://holdemforge.com/">Website</a> ·
   <a href="#whats-included">What's included</a> ·
   <a href="https://github.com/holdemforge/holdem-core">Open-source toolkit</a> ·
-  <a href="https://github.com/HoldemForge/texas-holdem-source-code-zh">中文</a>
+  <a href="https://github.com/HoldemForge/texas-holdem-source-code-zh">中文</a> ·
+  <a href="https://github.com/HoldemForge/texas-holdem-source-code-zh/blob/main/README.zh-Hant.md">繁體</a>
 </p>
 
 <p align="center">
@@ -30,7 +31,7 @@
 
 HoldemForge is the complete **Texas Hold'em source code** for a ready-to-deploy **poker club platform**. Players create clubs, invite friends and open tables; operators manage players, clubs and content from the owner panel. You get the full source code and deploy it on your own server with one script.
 
-This repository is the English overview; the full source code is delivered on purchase. Try the free [poker odds calculator](https://holdemforge.com/poker-odds-calculator/) built on our open-source engine.
+This repository is the English overview; the full source code is delivered on purchase. Try the free [poker odds calculator](https://holdemforge.com/poker-odds-calculator/) and [starting hand chart](https://holdemforge.com/poker-starting-hand-chart/), built on our open-source engine.
 
 > **Entertainment only.** There is no wallet, deposit, withdrawal or cash-out anywhere in the system. Chips are scores on the table.
 
@@ -111,6 +112,8 @@ Pricing, licensing and support: [get in touch](#contact).
 ## Open source
 
 [**holdem-core**](https://github.com/holdemforge/holdem-core) — an open-source Texas Hold'em toolkit from HoldemForge for TypeScript: hand evaluation (~20 million hands per second, verified on all 133,784,560 seven-card hands), exact equity, side-pot settlement and unbiased shuffling. MIT licensed.
+
+[**poker-starting-hand-equity**](https://github.com/HoldemForge/poker-starting-hand-equity) — the preflop all-in equity of every Hold'em and Short Deck starting hand at 2 to 9 players, accurate to ±0.05 percentage points, as CSV files and an npm package, with the script that reproduces it. MIT licensed.
 
 ## What this is not
 
