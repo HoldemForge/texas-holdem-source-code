@@ -46,9 +46,11 @@ This repository is the English overview; the full source code is delivered on pu
 
 ## Features
 
+**Three games** — Texas Hold'em, [Short Deck (36 cards) and Omaha (four hole cards)](https://holdemforge.com/short-deck-omaha-source-code/). Each table chooses No-Limit or Pot-Limit, seats 2 to 9 players and sets its own blinds and buy-in range.
+
 **Clubs** — create a club or join one by its ID; appoint admins and manage members; set the club name, avatar and announcement; only authorised members can open tables.
 
-**Tables** — No-Limit Hold'em with blinds, buy-in range and seat count set per table; straddle; buy-ins approved by the club owner; time bank; spectating; table chat; rabbit hunting; Run It Twice; top-ups between hands; same-IP check when taking a seat; automatic reconnect after a dropped connection or when the app returns from the background.
+**Tables** — straddle; buy-ins approved by the club owner; time bank; spectating; table chat; rabbit hunting; Run It Twice; top-ups between hands; same-IP check when taking a seat; automatic reconnect after a dropped connection or when the app returns from the background.
 
 **Players** — sign up by phone (international codes supported) or email with a verification code; password reset; profile, avatar and signature; hand history and career stats; notifications and a message centre.
 
@@ -66,6 +68,13 @@ This repository is the English overview; the full source code is delivered on pu
 </p>
 
 **Poker app sign-in** · **Home and news** · **My poker clubs** · **Nine-player Texas Hold'em table (facing a raise)**
+
+<p>
+  <img src="assets/screenshots/omaha.jpg" alt="Omaha six-player table with four hole cards and pot-fraction bet buttons" width="200">
+  <img src="assets/screenshots/short-deck.jpg" alt="Short Deck six-player table at showdown, with 6+ and the ante on the felt" width="200">
+</p>
+
+**Omaha table** · **Short Deck showdown**
 
 ## Built with
 
