@@ -22,6 +22,10 @@
 </p>
 
 <p align="center">
+  <img src="assets/table-all-in.gif" alt="Texas Hold'em source code in action: nine-player table, four players all in, the board runs out and the winner takes the pot" width="260">
+</p>
+
+<p align="center">
   🎮 Want to try it first? <a href="#contact"><b>Contact us</b></a> for a personal demo account and play on a live server.
 </p>
 
