@@ -62,6 +62,8 @@ This repository is the English overview; the full source code is delivered on pu
 
 **Five languages** — English, Simplified Chinese, Traditional Chinese, Japanese, Korean.
 
+**Custom development** — game modes, features and the interface can be extended to your requirements, beyond what's listed here.
+
 ## Screenshots
 
 <p>
