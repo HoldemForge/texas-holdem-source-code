@@ -22,7 +22,7 @@
 </p>
 
 <p align="center">
-  <img src="assets/table-all-in.gif" alt="Texas Hold'em source code in action: nine-player table, four players all in, the board runs out and the winner takes the pot" width="260">
+  <img src="assets/table-all-in.gif" alt="Texas Hold'em source code in action: nine-player table, one player all in with two callers, the board runs out and the winner takes the pot" width="260">
 </p>
 
 <p align="center">
