@@ -48,6 +48,19 @@ This repository is the English overview; the full source code is delivered on pu
 
 > **Entertainment only.** There is no wallet, deposit, withdrawal or cash-out anywhere in the system. Chips are scores on the table.
 
+## Key features
+
+<table>
+  <tr><th nowrap align="left" valign="top">Games</th><td>Texas Hold'em · <a href="https://holdemforge.com/short-deck-omaha-source-code/">Short Deck (36 cards) · Omaha (four hole cards)</a> · No-Limit or Pot-Limit · 2 to 9 players · blinds and buy-in range set per table</td></tr>
+  <tr><th nowrap align="left" valign="top">Clubs</th><td>Create a club or join one by its ID · appoint admins and manage members · club name, avatar and announcement · only authorised members can open tables</td></tr>
+  <tr><th nowrap align="left" valign="top">Tables</th><td>Straddle · buy-ins approved by the club owner · time bank · spectating · table chat · rabbit hunting · Run It Twice · top-ups between hands · same-IP check when taking a seat · automatic reconnect after a dropped connection or a return from the background</td></tr>
+  <tr><th nowrap align="left" valign="top">Players</th><td>Sign-up by phone (international codes) or email with a verification code · password reset · profile, avatar and signature · hand history and career stats · notifications and a message centre</td></tr>
+  <tr><th nowrap align="left" valign="top">Operators</th><td>Owner panel: players, clubs, ads, website content, SMS / email providers, sign-up switches · admin panel scoped to assigned clubs · two marketing websites</td></tr>
+  <tr><th nowrap align="left" valign="top">Deployment</th><td><a href="#deployment">One-script Docker install</a> that generates every secret and can obtain HTTPS certificates · change domains without rebuilding the client · rebrand in one place · one Linux server and a domain name</td></tr>
+  <tr><th nowrap align="left" valign="top">Languages</th><td>English · Simplified Chinese · Traditional Chinese · Japanese · Korean</td></tr>
+  <tr><th nowrap align="left" valign="top">Custom development</th><td>Game modes, features and the interface can be extended to your requirements, beyond what's listed here</td></tr>
+</table>
+
 ## Who it's for
 
 | You are | You can use it to |
@@ -57,47 +70,30 @@ This repository is the English overview; the full source code is delivered on pu
 | A development agency | Rebrand it and deliver it to your clients |
 | A developer learning real-time multiplayer | Study a complete Cocos Creator + Node.js + WebSocket game |
 
-## Features
-
-**Three games** — Texas Hold'em, [Short Deck (36 cards) and Omaha (four hole cards)](https://holdemforge.com/short-deck-omaha-source-code/). Each table chooses No-Limit or Pot-Limit, seats 2 to 9 players and sets its own blinds and buy-in range.
-
-**Clubs** — create a club or join one by its ID; appoint admins and manage members; set the club name, avatar and announcement; only authorised members can open tables.
-
-**Tables** — straddle; buy-ins approved by the club owner; time bank; spectating; table chat; rabbit hunting; Run It Twice; top-ups between hands; same-IP check when taking a seat; automatic reconnect after a dropped connection or when the app returns from the background.
-
-**Players** — sign up by phone (international codes supported) or email with a verification code; password reset; profile, avatar and signature; hand history and career stats; notifications and a message centre.
-
-**Operators** — owner panel (players, clubs, ads, website content, SMS / email providers, sign-up switches); admin panel scoped to assigned clubs; two marketing websites.
-
-**Five languages** — English, Simplified Chinese, Traditional Chinese, Japanese, Korean.
-
-**Custom development** — game modes, features and the interface can be extended to your requirements, beyond what's listed here.
-
 ## Screenshots
 
-<p>
-  <img src="assets/gifs/create-club.gif" alt="Creating a poker club: type the club name and motto, then open the new club" width="200">
-  <img src="assets/gifs/open-table.gif" alt="Opening a table: set the blinds to 10/20, nine seats and two hours with buy-in approval on, then sit at the new table" width="200">
-  <img src="assets/gifs/approve-buy-in.gif" alt="The club owner approves a player's buy-in request from the table" width="200">
-</p>
+In the order you'd use it: sign in → set up a club → open a table → play → review your stats.
 
-**Create a club** · **Open a table** · **Approve a buy-in**
-
-<p>
-  <img src="assets/screenshots/sign-in.jpg" alt="Texas Hold'em poker app sign-in screen with phone and email options" width="200">
-  <img src="assets/screenshots/news.jpg" alt="Poker club platform home screen with messages and news" width="200">
-  <img src="assets/screenshots/clubs.jpg" alt="My poker clubs: three private clubs, each with a live table" width="200">
-  <img src="assets/screenshots/facing-raise.jpg" alt="Nine-player Texas Hold'em table, facing a raise with pot-fraction bet buttons" width="200">
-</p>
-
-**Poker app sign-in** · **Home and news** · **My poker clubs** · **Nine-player Texas Hold'em table (facing a raise)**
-
-<p>
-  <img src="assets/screenshots/omaha.jpg" alt="Omaha six-player table with four hole cards and pot-fraction bet buttons" width="200">
-  <img src="assets/screenshots/short-deck.jpg" alt="Short Deck six-player table at showdown, with 6+ and the ante on the felt" width="200">
-</p>
-
-**Omaha table** · **Short Deck showdown**
+<table>
+  <tr>
+    <td align="center" valign="top"><img src="assets/screenshots/sign-in.jpg" alt="Texas Hold'em poker app sign-in screen with phone and email options" width="200"><br><b>1 · Sign in</b><br>Phone or email</td>
+    <td align="center" valign="top"><img src="assets/screenshots/news.jpg" alt="Poker club platform home screen with messages and news" width="200"><br><b>2 · Inbox</b><br>Messages and news</td>
+    <td align="center" valign="top"><img src="assets/gifs/create-club.gif" alt="Creating a poker club: type the club name and motto, then open the new club" width="200"><br><b>3 · Create a club</b><br>Set a name and motto</td>
+  </tr>
+  <tr>
+    <td align="center" valign="top"><img src="assets/screenshots/clubs.jpg" alt="My poker clubs: three private clubs, each with a live table" width="200"><br><b>4 · My clubs</b><br>Live tables at a glance</td>
+    <td align="center" valign="top"><img src="assets/gifs/open-table.gif" alt="Opening a table: set the blinds to 10/20, nine seats and two hours with buy-in approval on, then sit at the new table" width="200"><br><b>5 · Open a table</b><br>Blinds, seats and duration</td>
+    <td align="center" valign="top"><img src="assets/gifs/approve-buy-in.gif" alt="The club owner approves a player's buy-in request from the table" width="200"><br><b>6 · Approve buy-ins</b><br>Right from the table</td>
+  </tr>
+  <tr>
+    <td align="center" valign="top"><img src="assets/screenshots/facing-raise.jpg" alt="Nine-player Texas Hold'em table, facing a raise with pot-fraction bet buttons" width="200"><br><b>7 · Nine-max Texas Hold'em</b><br>Pot-fraction bet buttons</td>
+    <td align="center" valign="top"><img src="assets/screenshots/omaha.jpg" alt="Omaha six-player table with four hole cards and pot-fraction bet buttons" width="200"><br><b>8 · Omaha</b><br>Four hole cards, Pot-Limit</td>
+    <td align="center" valign="top"><img src="assets/screenshots/short-deck.jpg" alt="Short Deck six-player table at showdown, with 6+ and the ante on the felt" width="200"><br><b>9 · Short Deck</b><br>36 cards, with antes</td>
+  </tr>
+  <tr>
+    <td colspan="3" align="center" valign="top"><img src="assets/screenshots/stats.jpg" alt="Poker stats screen: hands played, VPIP, preflop raise, showdown and all-in win rates, and recent games" width="200"><br><b>10 · Stats</b><br>Career stats and every game</td>
+  </tr>
+</table>
 
 ## Built with
 
