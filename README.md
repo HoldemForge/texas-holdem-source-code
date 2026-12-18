@@ -121,7 +121,7 @@ flowchart LR
     A --> R
 ```
 
-More technical detail: [System architecture](docs/architecture.md) (services, real-time messaging, how a hand runs, the chip ledger) · [Project structure](docs/project-structure.md)
+More technical detail: [System architecture](docs/architecture.md) (services, how a hand runs, shuffling, the chip ledger) · [Project structure](docs/project-structure.md)
 
 ## Deployment
 
