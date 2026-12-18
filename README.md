@@ -35,7 +35,8 @@
 </p>
 
 <p align="center">
-  🎮 Want to try it first? <a href="#contact"><b>Contact us</b></a> for a personal demo account and play on a live server.
+  ✅ Free demo account · ✅ Live code walkthrough before you buy · ✅ Pay in two parts: 40% + 60%<br>
+  <a href="#contact"><b>Contact us</b></a> for a demo account · <a href="#how-buying-works">How buying works</a>
 </p>
 
 ---
@@ -119,6 +120,8 @@ flowchart LR
     M --> R
     A --> R
 ```
+
+More technical detail: [System architecture](docs/architecture.md) (services, real-time messaging, how a hand runs, the chip ledger) · [Project structure](docs/project-structure.md)
 
 ## Deployment
 
