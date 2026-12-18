@@ -76,6 +76,14 @@ This repository is the English overview; the full source code is delivered on pu
 ## Screenshots
 
 <p>
+  <img src="assets/gifs/create-club.gif" alt="Creating a poker club: type the club name and motto, then open the new club" width="200">
+  <img src="assets/gifs/open-table.gif" alt="Opening a table: set the blinds to 10/20, nine seats and two hours with buy-in approval on, then sit at the new table" width="200">
+  <img src="assets/gifs/approve-buy-in.gif" alt="The club owner approves a player's buy-in request from the table" width="200">
+</p>
+
+**Create a club** · **Open a table** · **Approve a buy-in**
+
+<p>
   <img src="assets/screenshots/sign-in.jpg" alt="Texas Hold'em poker app sign-in screen with phone and email options" width="200">
   <img src="assets/screenshots/news.jpg" alt="Poker club platform home screen with messages and news" width="200">
   <img src="assets/screenshots/clubs.jpg" alt="My poker clubs: three private clubs, each with a live table" width="200">
