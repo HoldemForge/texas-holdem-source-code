@@ -13,6 +13,15 @@
 </p>
 
 <p align="center">
+  <a href="https://holdemforge.com/"><img src="https://img.shields.io/badge/website-holdemforge.com-C8963E?style=flat-square" alt="Website: holdemforge.com"></a>
+  <a href="https://t.me/holdemforge"><img src="https://img.shields.io/badge/Telegram-@holdemforge-26A5E4?style=flat-square&logo=telegram&logoColor=white" alt="Telegram: @holdemforge"></a>
+  <a href="#deployment"><img src="https://img.shields.io/badge/deploy-Docker,_one_command-2496ED?style=flat-square&logo=docker&logoColor=white" alt="Deployment: Docker, one command"></a>
+  <a href="https://holdemforge.com/short-deck-omaha-source-code/"><img src="https://img.shields.io/badge/games-Hold%27em_%C2%B7_Short_Deck_%C2%B7_Omaha-2E7D32?style=flat-square" alt="Games: Hold'em, Short Deck and Omaha"></a>
+  <a href="#built-with"><img src="https://img.shields.io/badge/stack-Cocos_Creator_%C2%B7_Node.js_%C2%B7_MySQL_%C2%B7_Redis-555555?style=flat-square" alt="Stack: Cocos Creator, Node.js, MySQL, Redis"></a>
+  <a href="#what-this-is-not"><img src="https://img.shields.io/badge/play_money_only-no_cash--out-8B1E1E?style=flat-square" alt="Play money only, no cash-out"></a>
+</p>
+
+<p align="center">
   <a href="#contact"><b>Contact us</b></a> ·
   <a href="https://holdemforge.com/">Website</a> ·
   <a href="#whats-included">What's included</a> ·
@@ -122,7 +131,31 @@ flowchart LR
 - Deployment guide, rebranding checklist, open-source licence list
 - A clean source snapshot — no test data, no third-party keys
 
-Pricing, licensing and support: [get in touch](#contact).
+## How buying works
+
+1. **Try the demo.** Ask us for a demo account and play on our test server from your phone. Free.
+2. **See the code.** A live screen-share: we walk you through the source and install it from scratch while you watch.
+3. **Pay 40%.** You receive the game client source (Cocos Creator project) and the deployment guide.
+4. **Pay 60%.** You receive the server, admin panels, websites and one-click deployment package. Support starts.
+
+Payment is in USDT on TRC-20, paid directly to us in two parts: 40% for the game client source, then the remaining 60% once you're satisfied. Prices and what each licence includes are on our website: [pricing and how buying works](https://holdemforge.com/#pricing).
+
+## Questions
+
+**Can I see a demo first?**
+Yes. Contact us for a demo account on our test server and play from your phone's browser. To see the code, book a live screen-share.
+
+**Do players need to download an app?**
+No. Players open the site in a phone or desktop browser. The same source can also be built into native Android and iOS apps, by you or by us.
+
+**Can I modify the code after I buy it?**
+Yes. You get the complete project source, not a compiled package. It uses common technology — TypeScript, Node.js, MySQL, Redis and Docker — so finding a developer to work on it is not hard, and you can also develop it yourself with AI coding tools.
+
+**Can you customise it for us?**
+Yes. Game modes, features and the interface can be extended to your requirements, beyond what the system does today. Send us what you have in mind and we'll quote.
+
+**How much does it cost?**
+Prices and what each licence includes are on our website: [pricing and how buying works](https://holdemforge.com/#pricing).
 
 ## Open source
 

@@ -1,0 +1,11 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Questions, demo account or quote
+    url: https://holdemforge.com/#contact
+    about: Email hello@holdemforge.com or message @holdemforge on Telegram. We reply within 24 hours.
+  - name: Telegram @holdemforge
+    url: https://t.me/holdemforge
+    about: Message us on Telegram.
+  - name: Security problem
+    url: https://github.com/HoldemForge/texas-holdem-source-code/security/policy
+    about: Please report security problems privately, not in a public issue.
